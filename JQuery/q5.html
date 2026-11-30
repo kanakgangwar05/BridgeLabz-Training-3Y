@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Team Directory</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <style>
+        .department { border: 1px solid gray; padding: 15px; margin: 10px; }
+        .employee, .manager { padding: 8px; cursor: pointer; }
+        .contact { display: none; }
+        .highlight { background: lightyellow; }
+    </style>
+</head>
+<body>
+    <header><h1>Team Directory</h1></header>
+
+    <main>
+        <button id="random">Highlight Random Employee's Siblings</button>
+        <button id="collapse">Collapse / Expand Teams</button>
+
+        <section class="department">
+            <h2 class="dept">Development</h2>
+            <div class="team">
+                <div class="manager">Manager: Amit</div>
+                <div class="reports">
+                    <div class="employee">Riya</div><p class="contact">riya@example.com</p>
+                    <div class="employee">Neha</div><p class="contact">neha@example.com</p>
+                    <div class="employee">Rahul</div><p class="contact">rahul@example.com</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="department">
+            <h2 class="dept">Design</h2>
+            <div class="team">
+                <div class="manager">Manager: Priya</div>
+                <div class="reports">
+                    <div class="employee">Aman</div><p class="contact">aman@example.com</p>
+                    <div class="employee">Sara</div><p class="contact">sara@example.com</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="q5.js"></script>
+</body>
+</html>
