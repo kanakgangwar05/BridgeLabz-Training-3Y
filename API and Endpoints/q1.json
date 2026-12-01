@@ -1,0 +1,9 @@
+{
+  "products": [
+    {"id": 1, "name": "Laptop", "price": 50000, "image": "https://placehold.co/100x100?text=Laptop"},
+    {"id": 2, "name": "Mouse", "price": 500, "image": "https://placehold.co/100x100?text=Mouse"},
+    {"id": 3, "name": "Keyboard", "price": 1200, "image": "https://placehold.co/100x100?text=Keyboard"},
+    {"id": 4, "name": "Monitor", "price": 9000, "image": "https://placehold.co/100x100?text=Monitor"},
+    {"id": 5, "name": "Headphones", "price": 2000, "image": "https://placehold.co/100x100?text=Headphones"}
+  ]
+}

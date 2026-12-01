@@ -1,0 +1,23 @@
+{
+  "users": [
+    {"id": 1, "name": "Amit"},
+    {"id": 2, "name": "Riya"},
+    {"id": 3, "name": "Rahul"},
+    {"id": 4, "name": "Neha"},
+    {"id": 5, "name": "Aman"}
+  ],
+  "orders": [
+    {"id": 1, "product": "Laptop"},
+    {"id": 2, "product": "Mouse"},
+    {"id": 3, "product": "Keyboard"},
+    {"id": 4, "product": "Monitor"},
+    {"id": 5, "product": "Headphones"}
+  ],
+  "products": [
+    {"id": 1, "name": "Laptop"},
+    {"id": 2, "name": "Mouse"},
+    {"id": 3, "name": "Keyboard"},
+    {"id": 4, "name": "Monitor"},
+    {"id": 5, "name": "Headphones"}
+  ]
+}
